@@ -1,0 +1,30 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# External binary dependency (fetch via scripts/fetch-pdfium.ps1)
+assets/pdfium.dll
+
+# Portable packages & release archives
+/portable/
+*.zip
+*.exe
+*.dll
+*.pdb
+
+# Local app data & user notes
+/rustnote_data/
+*.xopp
+*.xoj
+
+# Reference / scratch files
+/reference/
+/docs/
+
+# Secrets, logs, temp & OS files
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
